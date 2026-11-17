@@ -10,32 +10,72 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ step 1:
+ 1. Select the new file to draw the new sketch and draw at the frontside.
+ 2. Draw a four circles of 32mm,80mm,42mm and 64mm.
+ 3.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222054" src="https://github.com/user-attachments/assets/fcfc6ba4-dc69-41b8-a1b1-760abcd3d215" />
+
+
+ Step 2:
+ 1. Draw a small line between 80mm circle and 42mm circle.
+ 2. Then by using circular pattern make six pattern like that.
+ 3. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222438" src="https://github.com/user-attachments/assets/3e4b3585-ce00-4935-a158-310be996a1e1" />
+ 4. cut the unwanted parts after finishing.
+ 5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222623" src="https://github.com/user-attachments/assets/7122f7f7-0d47-481d-b595-820b9f84ca89" />
+
+
+
+Step 3:
+1.Then draw a 60mm line from the centre to the bottom and top and also from that point draw a 50mm line leftwards.
+2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222810" src="https://github.com/user-attachments/assets/a37f2866-6770-4f34-9a2a-d1cbf4041108" />
+3. Then draw a 42mm and 30mm cirlce at the bottom point line.
+4. Then draw a 30mm and 40mm circle at the middle line point.
+5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223044" src="https://github.com/user-attachments/assets/bb5e51de-dd77-4469-bc09-c880a4c6fe48" />
+
+
+
+Step 4:
+1. Draw a tangent line to connect the centre point circle and bottom point circle.
+2. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223349" src="https://github.com/user-attachments/assets/9f9f7551-5a74-46c2-b642-c36d87441c66" />
+3. Now draw a 40mm circle at the botoom to tangent it with the centre point cirlce and bottom line circle.
+4. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223540" src="https://github.com/user-attachments/assets/2f388b7f-3711-44bb-9fa4-536eac829f0f" />
+
+
+
+Step 5:
+1. Now mirror the bottom part to the top on left side.
+2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 223644" src="https://github.com/user-attachments/assets/c0dde885-19a0-4085-8091-8638ffffe21d" />
+3. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223743" src="https://github.com/user-attachments/assets/a2be13ff-46f8-422e-9fb7-47339ee3fab5" />
+
+
+
+Step 6:
+1. Now mirror the left side part to the right side by using mirror option.
+2. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223913" src="https://github.com/user-attachments/assets/38a53d77-1772-472b-a849-85b9c634f299" />
+3. Now trim all the unwanted lines.
+4. <img width="1920" height="1080" alt="Screenshot 2026-11-17 224212" src="https://github.com/user-attachments/assets/cad49508-c3a3-4680-b5f9-65fd71a1893f" />
+
+
+
+
+Step 7:
+1.Extrude it 20mm.
+2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/961689ee-6678-439e-b9ad-0e72efd370bb" />
+
+
+
+
+
+
+
+
+
+
 
  ## OUTPUT
+ <img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/0ea0f0ab-5277-414e-8f92-99cf45e8a518" />
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b64d2ecb-7ed4-4462-ad3c-1376664bfcdd" />
+
  
  
  ## RESULT
