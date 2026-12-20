@@ -73,8 +73,7 @@ Step 7:
 
 
  ## OUTPUT
- <img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/0ea0f0ab-5277-414e-8f92-99cf45e8a518" />
- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b64d2ecb-7ed4-4462-ad3c-1376664bfcdd" />
+ <img width="1202" height="802" alt="Screenshot 2026-11-28 193149" src="https://github.com/user-attachments/assets/6d6d0618-7240-42a5-9c9c-96a127739c16" />
 
  
  
