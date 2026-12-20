@@ -13,25 +13,20 @@
  step 1:
  1. Select the new file to draw the new sketch and draw at the frontside.
  2. Draw a four circles of 32mm,80mm,42mm and 64mm.
- 3.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222054" src="https://github.com/user-attachments/assets/fcfc6ba4-dc69-41b8-a1b1-760abcd3d215" />
 
 
  Step 2:
  1. Draw a small line between 80mm circle and 42mm circle.
  2. Then by using circular pattern make six pattern like that.
- 3. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222438" src="https://github.com/user-attachments/assets/3e4b3585-ce00-4935-a158-310be996a1e1" />
- 4. cut the unwanted parts after finishing.
- 5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 222623" src="https://github.com/user-attachments/assets/7122f7f7-0d47-481d-b595-820b9f84ca89" />
+ 3. cut the unwanted parts after finishing.
+
 
 
 
 Step 3:
 1.Then draw a 60mm line from the centre to the bottom and top and also from that point draw a 50mm line leftwards.
-2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 222810" src="https://github.com/user-attachments/assets/a37f2866-6770-4f34-9a2a-d1cbf4041108" />
-3. Then draw a 42mm and 30mm cirlce at the bottom point line.
-4. Then draw a 30mm and 40mm circle at the middle line point.
-5. <img width="1920" height="1080" alt="Screenshot 2026-11-17 223044" src="https://github.com/user-attachments/assets/bb5e51de-dd77-4469-bc09-c880a4c6fe48" />
-
+2. Then draw a 42mm and 30mm cirlce at the bottom point line.
+3. Then draw a 30mm and 40mm circle at the middle line point.
 
 
 Step 4:
@@ -60,7 +55,6 @@ Step 6:
 
 Step 7:
 1.Extrude it 20mm.
-2.<img width="1920" height="1080" alt="Screenshot 2026-11-17 224345" src="https://github.com/user-attachments/assets/961689ee-6678-439e-b9ad-0e72efd370bb" />
 
 
 
